@@ -1,6 +1,6 @@
 ### Game Concept
 
-**2d Platform game** where the player has to find chickens inside a killer machine and save as many as possible
+**2d Platform game** where the player has to find chickens inside a killer machine and save as many as possible solving puzzles to avoid deadly traps.
 
 **Main Influences:**
 * Super Mario Bros. [wiki](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
