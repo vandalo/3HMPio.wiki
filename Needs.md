@@ -2,13 +2,14 @@
 * Unity "In the cloud" project 2d
 * Player controller **(Acceleration, Gravity, Speeds... publics in Script)**:
      * Moves left/right
-     * Jumps
+     * Jump (Jump button)
+     * Cluck (Call active clones)
       
-* Clone (Reproduces every player' inputs with delay)  
+* Clone (Follows the player when Action Button is down)  
      * Disabled untill activated by collision his own "ActivationCollider"
      * Has a "Time Delay" attribute 
-     * Value chosen random between 2 variables (publics) 
+     * Time Delay Value chosen random between 2 variables (publics) 
 
-* Solid object to walk over
-* Solid object that destroys player or clone in collision
+* Solid object to walk over (Platform)
+* Solid object that destroys player or clone in collision (Lava)
 * Respawn player in random Active clone collision when destroyed
