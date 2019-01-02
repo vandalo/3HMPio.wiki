@@ -7,6 +7,6 @@
 ***
 
 
-* **Main goal:** Free certain number of chickens by guiding them in group to a specific location.
+* **Main goal:** Free certain number of chickens by guiding them to a specific location.
 * **Control:** The player controls 1 chicken. He can run left/right and jump. Additionally, the player can **hold** the **Cluck Button** to make the group of chicken move to him or to follow him if they're in the same location.
 * **Death**: If the controlled chicken dies, the player respawns in another random chicken from the group. If there's no more chickens the the game is over.
