@@ -16,4 +16,4 @@
 * [Background](https://github.com/vandalo/3HMPio/wiki/Background)
 * [Sound & Music](https://github.com/vandalo/3HMPio/wiki/Sound-&-Music)
 * [Logic Support & tools](https://github.com/vandalo/3HMPio/wiki/Logic-Support-&-Tools)
-* [Look & feel](https://github.com/BlackHoleGames/Blackhole/wiki/Look-&-Feel)
+* [Look & feel](https://github.com/vandalo/3HMPio/wiki/Look-&-Feel)
