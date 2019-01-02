@@ -1,1 +1,1 @@
-Que os parecería que los pollos (ya sé que caminan) se movieran dando saltitos como los gorriones, porque hacen gracia. ref: [Mario3 boot](https://www.youtube.com/watch?v=FbRw5F-ypgU)
+* Qué os parecería que los pollos (ya sé que caminan) se movieran dando saltitos como los gorriones, porque hacen gracia? ref: [Mario3 boot](https://www.youtube.com/watch?v=FbRw5F-ypgU)
