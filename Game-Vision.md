@@ -13,7 +13,7 @@
 
 
 
-**Lemmings (DMA Design, 1891)** Puzzle-platformer. Guide a group of anthropomorphised lemmings through a number of obstacles to a designated exit. To save the required number of lemmings to win, one must determine how to assign a limited number of eight different skills to specific lemmings that allow the selected lemming to alter the landscape, to affect the behaviour of other lemmings, or to clear obstacles to create a safe passage for the rest of the lemmings. [Gameplay video](https://www.youtube.com/watch?v=YV5DXInszqY)
+**Lemmings (DMA Design, 1891)** Puzzle-platformer. Guide a group of lemmings through a number of obstacles to a designated exit. To save the required number of lemmings to win, one must determine how to assign a limited number of eight different skills to specific lemmings that allow the selected lemming to alter the landscape, to affect the behaviour of other lemmings, or to clear obstacles to create a safe passage for the rest of the lemmings. [Gameplay video](https://www.youtube.com/watch?v=YV5DXInszqY)
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/0/0c/Lemmings-BoxScan.jpg/220px-Lemmings-BoxScan.jpg)
 
