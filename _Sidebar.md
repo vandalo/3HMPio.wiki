@@ -7,10 +7,10 @@
 **Content**
 
 * [Game vision](https://github.com/vandalo/3HMPio/wiki/Game-Vision)
-* [Core gameplay](https://github.com/BlackHoleGames/Blackhole/wiki/Core-Gameplay) 
-   * [Game Flow](https://github.com/BlackHoleGames/Blackhole/wiki/Game-Flow)
-   * [HUD & Camera](https://github.com/BlackHoleGames/Blackhole/wiki/HUD-&-Camera)
-   * [Player](https://github.com/BlackHoleGames/Blackhole/wiki/Player)
+* [Core gameplay](https://github.com/vandalo/3HMPio/wiki/Core-Gameplay) 
+   * [Game Flow]()
+   * [HUD & Camera]()
+   * [Player]()
 
 * [Mood board](https://github.com/BlackHoleGames/Blackhole/wiki/Moodboard)
 * [Background](https://github.com/BlackHoleGames/Blackhole/wiki/Background)
