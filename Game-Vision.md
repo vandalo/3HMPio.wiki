@@ -18,21 +18,3 @@
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/0/0c/Lemmings-BoxScan.jpg/220px-Lemmings-BoxScan.jpg)
 
 
-
-
-***
-
-
-### Game Pillars
-* Dual control (Between player and group)
-* Low plaform skills required focuses in puzzle solving
-* Frequently deaths
-* Not too high none-stop pacing
-
-
-
-### Game Avoids
-* Avoid high platform skills
-* Avoid heavy simulation or realistic physics
-* Avoid heavy or realistic art
-* Avoid story heavy content or long intros
