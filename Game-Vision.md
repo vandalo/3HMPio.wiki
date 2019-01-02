@@ -24,12 +24,15 @@
 
 
 ### Game Pillars
-* Gameplay variations in-game
-* Time manipulation
-* Frenetic Game Speed
+* Dual control (Between player and group)
+* Low plaform skills required focuses in puzzle solving
+* Frequently deaths
+* Not too high none-stop pacing
+
 
 
 ### Game Avoids
+* Avoid high platform skills
 * Avoid heavy simulation or realistic physics
 * Avoid heavy or realistic art
 * Avoid story heavy content or long intros
