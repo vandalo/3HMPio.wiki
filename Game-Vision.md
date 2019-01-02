@@ -6,9 +6,9 @@
 * Super Mario Bros. [wiki](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
 * Lemmings [wiki](https://en.wikipedia.org/wiki/Lemmings_(video_game))
 
-**1942 (Capcom, 1984)** is a vertically scrolling shoot 'em up made set in the Pacific theater of World War II. The goal is to reach Tokyo and destroy the entire Japanese air fleet. There were few enemies: Kawasaki Ki-61s, Mitsubishi A6M Zeros and Kawasaki Ki-48s. The boss plane is a Nakajima G8N. [Gameplay video](https://www.youtube.com/watch?v=WRnn-bhv-AE)
+**Super Mario Bros. (Nintendo, 1985)** Players control Mario, or his brother Luigi in the multiplayer mode, as they travel the Mushroom Kingdom to rescue Princess Toadstool from the antagonist, Bowser. They must traverse side-scrolling stages while avoiding hazards such as enemies and pits with the aid of power-ups such as the Super Mushroom, Fire Flower and Starman. [Gameplay video](https://www.youtube.com/watch?v=rLl9XBg7wSs&t)
 
-![](https://upload.wikimedia.org/wikipedia/en/thumb/5/52/1942_arcade_flyer.png/220px-1942_arcade_flyer.png)
+![](https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Super_Mario_Bros._box.png/220px-Super_Mario_Bros._box.png)
 
 
 
