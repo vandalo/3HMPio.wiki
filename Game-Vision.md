@@ -6,7 +6,7 @@
 * Super Mario Bros. [wiki](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
 * Lemmings [wiki](https://en.wikipedia.org/wiki/Lemmings_(video_game))
 
-**Super Mario Bros. (Nintendo, 1985)** Players control Mario, or his brother Luigi in the multiplayer mode, as they travel the Mushroom Kingdom to rescue Princess Toadstool from the antagonist, Bowser. They must traverse side-scrolling stages while avoiding hazards such as enemies and pits with the aid of power-ups such as the Super Mushroom, Fire Flower and Starman. [Gameplay video](https://www.youtube.com/watch?v=rLl9XBg7wSs&t)
+**Super Mario Bros. (Nintendo, 1985)** Players control Mario as they travel the Mushroom Kingdom to rescue Princess Toadstool from the antagonist, Bowser. They must traverse side-scrolling stages while avoiding hazards such as enemies and pits with the aid of power-ups such as the Super Mushroom, Fire Flower and Starman. [Gameplay video](https://www.youtube.com/watch?v=rLl9XBg7wSs&t)
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Super_Mario_Bros._box.png/220px-Super_Mario_Bros._box.png)
 
