@@ -1,5 +1,6 @@
 
 * [Game vision](https://github.com/vandalo/3HMPio/wiki/Game-Vision)
+* [Game Pillars](https://github.com/vandalo/3HMPio/wiki/Game-Pillars-&-Avoids)
 * [Core gameplay](https://github.com/vandalo/3HMPio/wiki/Core-Gameplay) 
    * [Game Flow]()
    * [HUD & Camera]()
