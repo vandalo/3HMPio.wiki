@@ -1,6 +1,4 @@
 
-### **Chicken Flock**
-
 * [Game vision](https://github.com/vandalo/3HMPio/wiki/Game-Vision)
 * [Core gameplay](https://github.com/vandalo/3HMPio/wiki/Core-Gameplay) 
    * [Game Flow]()
