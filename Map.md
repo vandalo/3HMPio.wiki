@@ -32,15 +32,15 @@
 
 ### Map Mechanics:
 
-* **Full of conveyor belts**
+* **Full of conveyor belts** (Transport the chickens)
 
 ![](https://i.ibb.co/VNZKLJB/Conveyor-Belt.jpg)
 
-* **A lot of CogWheels:**
+* **A lot of CogWheels** Transport the chickens
 
 ![](https://i.ibb.co/2ckWgJC/Cogwheel.jpg)
 
-* **Gas leaks:**
+* **Gas leaks:** (Pushes the chickens, can be used to jump high or block a path)
 
 ![](https://localtvkstu.files.wordpress.com/2018/06/1280x960_80307c00-konzp.jpg?quality=85&strip=all&w=400&h=225&crop=1)
 
