@@ -18,3 +18,4 @@
 * [Sound & Music](https://github.com/vandalo/3HMPio/wiki/Sound-&-Music)
 * [Logic Support & tools](https://github.com/vandalo/3HMPio/wiki/Logic-Support-&-Tools)
 * [Look & feel](https://github.com/vandalo/3HMPio/wiki/Look-&-Feel)
+* [References](https://github.com/vandalo/3HMPio/wiki/References)
