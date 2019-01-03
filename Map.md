@@ -1,3 +1,35 @@
+**Map Mechanics:**
+* Conveyor belts
+* CogWheels
+* Gas leaks
+* Mobile platforms
+
+**Map Indicators:**
+* Leds
+* Pressure Gauges
+
+**Map Triggers:**
+* Buttons
+* Valves
+* Suicide cables
+
+**Map Hazzards:**
+* Power Saw
+* Robot arms (Claw, Laser, Hammer...)
+* Needles
+* Boiling Oil
+* Electric Cables
+
+**Map aesthetics:
+* Cogwheels
+* Cables
+* Sparks
+* Chains
+
+
+
+***
+
 ### Map Mechanics:
 
 * **Full of conveyor belts**
