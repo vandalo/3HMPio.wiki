@@ -2,6 +2,7 @@
 * Conveyor belts
 * CogWheels
 * Gas leaks
+* Hooks
 * Mobile platforms
 
 **Map Indicators:**
