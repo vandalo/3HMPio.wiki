@@ -28,3 +28,8 @@
 
 ***
 
+**Cogwheels designs (Download for full size)**
+
+![](https://i.ibb.co/mHwm32b/Cogwheel-Designs.jpg)
+
+***
