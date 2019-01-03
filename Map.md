@@ -51,6 +51,6 @@
 
 **Map Aesthetics:**
 
-* ** Parallax Sample:**
+* **Parallax Sample:**
 
 ![](https://i.ibb.co/GFr66Gz/Parallax.gif)
