@@ -16,11 +16,15 @@
 
 ***
 
-**Map Elements References (Download for full size)**
+**Map Sample 2 (Download for full size)**
 
-![](https://i.ibb.co/RySjqRH/Sample-Map.jpg)
+![](https://i.ibb.co/XLZLn80/Sample-Map2.png)
 
 ***
 
+**Map Sample 2 (Download for full size)**
 
+![](https://i.ibb.co/XLZLn80/Sample-Map2.png)
+
+***
 
