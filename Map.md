@@ -20,7 +20,7 @@
 * Boiling Oil
 * Electric Cables
 
-**Map aesthetics:
+**Map aesthetics:**
 * Cogwheels
 * Cables
 * Sparks
