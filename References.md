@@ -22,9 +22,9 @@
 
 ***
 
-**Map Sample 2 (Download for full size)**
+**Robot arms designs (Download for full size)**
 
-![](https://i.ibb.co/XLZLn80/Sample-Map2.png)
+![](https://i.ibb.co/XkGgMRk/Robots-Designs.jpg)
 
 ***
 
