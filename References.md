@@ -1,3 +1,9 @@
+**Mood references (Download for full size)**
+
+![](https://i.ibb.co/bJtrPq7/Inside-Ref.jpg)
+
+***
+
 **Map References (Download for full size)**
 
 ![](https://i.ibb.co/znFQG7K/Map-References.jpg)
