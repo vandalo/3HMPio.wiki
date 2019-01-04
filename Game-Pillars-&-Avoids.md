@@ -11,3 +11,8 @@
 * Avoid heavy simulation or realistic physics
 * Avoid heavy or realistic art
 * Avoid story heavy content or long intros
+
+***
+# User Story Mapping
+
+![](https://i.ibb.co/v4G9YQP/User-Story-Mapping.jpg)
