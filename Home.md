@@ -5,6 +5,7 @@
    * [Game Flow]()
    * [HUD & Camera]()
    * [Player]()
+   * [Clones](https://github.com/vandalo/3HMPio/wiki/Clones)
    * [Map](https://github.com/vandalo/3HMPio/wiki/Map)
 * [Moodboard](https://github.com/vandalo/3HMPio/wiki/Moodboard)
 * [Background](https://github.com/vandalo/3HMPio/wiki/Background)
