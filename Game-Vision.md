@@ -5,7 +5,7 @@
 **Main Influences:**
 * Super Mario Bros. [wiki](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
 * Lemmings [wiki](https://en.wikipedia.org/wiki/Lemmings_(video_game))
-* Krusty's Fun House[wiki](https://en.wikipedia.org/wiki/Krusty%27s_Fun_House)
+* Krusty's Fun House [wiki](https://en.wikipedia.org/wiki/Krusty%27s_Fun_House)
 
 **Super Mario Bros. (Nintendo, 1985)** Players control Mario as they travel the Mushroom Kingdom to rescue Princess Toadstool from the antagonist, Bowser. They must traverse side-scrolling stages while avoiding hazards such as enemies and pits with the aid of power-ups such as the Super Mushroom, Fire Flower and Starman. [Gameplay video](https://www.youtube.com/watch?v=rLl9XBg7wSs&t)
 
