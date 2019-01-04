@@ -15,4 +15,4 @@
 ***
 # User Story Mapping
 
-![](https://i.ibb.co/v4G9YQP/User-Story-Mapping.jpg)
+![](https://i.ibb.co/s9TgBPk/User-Story-Mapping.jpg)
