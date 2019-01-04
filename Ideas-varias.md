@@ -10,7 +10,7 @@
 
 * Estas en una cinta mecánica con otros pollos
 
-* Tienes q esconderte de los brazos robots de manera secuencial como en Inside [Video 17:20](https://youtu.be/vPcolQbesz4?t=1039)
+* Tienes q esconderte de los brazos robots de manera secuencial como en Inside [(Video min17:20)](https://youtu.be/vPcolQbesz4?t=1039)
 
 ***
 
