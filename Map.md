@@ -1,6 +1,7 @@
 **Map Mechanics:**
 * Conveyor belts
 * CogWheels
+* Tubes
 * Gas leaks
 * Hooks
 * Mobile platforms
