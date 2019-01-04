@@ -17,4 +17,7 @@
 ### El pollo
 * primero empiezan a caer pollos, el jugador no sabe cuál será él (Random 1-4(p7))
 
+***
 
+### Hazzards
+* Lanzallamas (normales, dobles giratorios, etc)
