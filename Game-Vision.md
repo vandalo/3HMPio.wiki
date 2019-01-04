@@ -21,6 +21,6 @@
 
 ***
 
-**Krusty's Fun House (Fox Williams, 1992)** The player directs small rats to an extermination area through complicated maze-like levels. The player controls Krusty the Clown, who must navigate through his Krusty Brand Fun House. Each level is a puzzle in which a number of rats must be exterminated. Using different objects and obstacles, Krusty must create a path for the rats to follow and guide them towards an extermination device. Other creatures such as snakes and flying pigs attempt to hinder Krusty's progress by injuring him; he must throw pies in order to defeat them. [Gameplay video](https://www.youtube.com/watch?v=_4QvRFDE1xk)
+**Krusty's Fun House (Fox Williams, 1992)** The player directs small rats to an extermination area through complicated maze-like levels. The player controls Krusty the Clown, who must navigate through his Krusty Brand Fun House. Using different objects and obstacles, Krusty must create a path for the rats to follow and guide them towards an extermination device. Other creatures such as snakes and flying pigs attempt to hinder Krusty's progress by injuring him; he must throw pies in order to defeat them. [Gameplay video](https://www.youtube.com/watch?v=_4QvRFDE1xk)
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/9/96/NES_Krusty%27s_Fun_House.jpg/220px-NES_Krusty%27s_Fun_House.jpg)
