@@ -12,6 +12,10 @@
 
 * Tienes q esconderte de los brazos robots de manera secuencial como en Inside [(Video 17:20)](https://youtu.be/vPcolQbesz4?t=1039)
 
+* Posibles collectibles
+    * kikos
+    * tuercas/tornillos
+
 ***
 
 ### El pollo
