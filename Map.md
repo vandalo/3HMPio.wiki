@@ -11,15 +11,17 @@
 * Pressure Gauges
 
 **Map Triggers:**
-* Valves
-* Suicide cables
+* Steam Caps: pot lid losing steam, if a chicken stays a few seconds on top, the pressure rises activating something
+* Suicide cables: Suicide your current chicken to shut down a machine
+* Button: Jump over to activate
 
 **Map Hazzards:**
-* Power Saw
+* Power Saw: Touch ir causes death
 * Robot arms (Claw, Laser, Hammer...)
-* Needles
-* Boiling Oil
-* Electric Cables
+* Needles: Falling over causes death
+* Boiling Oil: Touch it causes death
+* Dripping Oil: Touch it causes death 
+* Electric Cables: Touch ir causes death
 
 **Map Aesthetics:**
 * Cogwheels
