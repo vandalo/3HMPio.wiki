@@ -11,7 +11,6 @@
 * Pressure Gauges
 
 **Map Triggers:**
-* Buttons
 * Valves
 * Suicide cables
 
