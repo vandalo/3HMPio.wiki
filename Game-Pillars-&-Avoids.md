@@ -17,5 +17,5 @@
 
 ![](https://i.ibb.co/s9TgBPk/User-Story-Mapping.jpg)
 
-### Core Loop
+### Core Game Loop
 Explore > Avoid Hazzards > Solve Puzzle > Repeat
