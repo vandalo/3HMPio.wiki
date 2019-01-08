@@ -1,3 +1,6 @@
+### Core Loop
+Explore > Avoid Hazzards > Solve Puzzle > Repeat
+
 ### Controls
 * Left/Right
 * Jump Button
