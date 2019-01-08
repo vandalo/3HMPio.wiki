@@ -1,17 +1,17 @@
 ### Core Loop
 Explore > Avoid Hazzards > Solve Puzzle > Repeat
 
-### Controls
+### Controls 
 * Left/Right
 * Jump Button
-* Cluck Button (Call)
+* Cluck Button (provisional)
 
 
 ***
 
 
 * **Main goal:** Free certain number of chickens by guiding them to a specific location.
-* **Control:** The player controls 1 chicken. He can run left/right and jump. Additionally, the player can **hold** the **Cluck Button** to make the group of chicken move to him or to follow him if they're in the same location.
+* **Control:(provisional)** The player controls 1 chicken. He can run left/right and jump. Additionally, the player can **hold** the **Cluck Button** to make the group of chicken move to him or to follow him if they're in the same location.
 
 ![](https://i.ibb.co/3CQHzqp/CLUCKanim.gif)
 
