@@ -16,6 +16,7 @@
 * Button: Jump over to activate
 
 **Map Hazzards:**
+* Chicken Smasher: Be under when stomps causes death
 * Power Saw: Touch ir causes death
 * Robot arms (Claw, Laser, Hammer...)
 * Needles: Falling over causes death
