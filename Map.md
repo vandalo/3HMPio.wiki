@@ -1,6 +1,12 @@
 **Map Mechanics:**
 * Conveyor belts
+
+![](https://i.ibb.co/QX1TJ7j/Conveyor.png)
+
 * CogWheels
+
+![](https://i.ibb.co/fSBBBgw/CogWheel.png)
+
 * Tubes
 * Gas leaks
 * Hooks
@@ -8,6 +14,9 @@
 
 **Map Indicators:**
 * Leds
+
+![](https://i.ibb.co/FJhhnjm/Leds.png)
+
 * Pressure Gauges
 
 **Map Triggers:**
@@ -15,11 +24,22 @@
 * Suicide cables: Suicide your current chicken to shut down a machine
 * Button: Jump over to activate
 
+![](https://i.ibb.co/PcG94vH/Buttons.png)
+
 **Map Hazzards:**
 * Chicken Smasher: Be under when stomps causes death
+
+![](https://i.ibb.co/t2ZFMXF/Smasher.png)
+
 * Power Saw: Touch ir causes death
+
+![](https://i.ibb.co/zsh9knF/PowerSaw.png)
+
 * Robot arms (Claw, Laser, Hammer...)
 * Needles: Falling over causes death
+
+![](https://i.ibb.co/gZyn3t4/Needles.png)
+
 * Boiling Oil: Touch it causes death
 * Dripping Oil: Touch it causes death 
 * Electric Cables: Touch ir causes death
