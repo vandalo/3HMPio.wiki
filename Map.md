@@ -22,7 +22,7 @@
 **Map Triggers:**
 * Steam Caps: pot lid losing steam, if a chicken stays a few seconds on top, the pressure rises activating something
 * Suicide cables: Suicide your current chicken to shut down a machine
-* Button: Jump over to activate
+* Button: Jump over to activate. A button may be correlated with other buttons making them rise and turn off:
 
 ![](https://i.ibb.co/PcG94vH/Buttons.png)
 
