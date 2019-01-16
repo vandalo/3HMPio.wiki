@@ -12,7 +12,7 @@
 * [Core gameplay](https://github.com/vandalo/3HMPio/wiki/Core-Gameplay) 
    * [Game Flow]()
    * [HUD & Camera]()
-   * [Player]()
+   * [Player](https://github.com/vandalo/3HMPio/wiki/Player)
    * [Clones](https://github.com/vandalo/3HMPio/wiki/Clones)
    * [Map](https://github.com/vandalo/3HMPio/wiki/Map)
 
