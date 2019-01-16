@@ -1,3 +1,20 @@
+** Prototype Needs**
+* Fixed Platform (m50)
+* Conveyor belt (m50)
+* Chicken 45x70
+* Chafapollos 100x100
+* Button  
+
+
+
+
+
+
+
+
+
+
+
 ## Basic:
 * Unity "In the cloud" project 2d
 * Player controller **(Acceleration, Gravity, Speeds... publics in Script)**:
