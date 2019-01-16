@@ -7,7 +7,7 @@
 
 **Each Imported Image**
 * Image > Import Setting > Texture Type: **Sprite(2D and UI)**
-* Image > Import Setting > Pixels per Unit: **100**
+* Image > Import Setting > Pixels per Unit: **128**
 * Image > Import Setting > Filter Mode: **Point(no filter)**
 * Image > Import Setting > Compression: **None**
 
