@@ -1,12 +1,12 @@
 **Main Camera**
 * Camera > Projection > **Orthographic**
-* Camera > Projection > **Size: 5**
+* Camera > Projection > **Size: 5,4**
 
-**Each section of modular structure must be at least 54x54px or multiple (108, 162, 216, 270, 324...)**
+**Each section of modular structure must be at least 50x50px or multiple (100, 150, 200, 250...)**
 
 **Each Imported Image**
 * Image > Import Setting > Texture Type: **Sprite(2D and UI)**
-* Image > Import Setting > Pixels per Unit: **108**
+* Image > Import Setting > Pixels per Unit: **100**
 * Image > Import Setting > Filter Mode: **Point(no filter)**
 * Image > Import Setting > Compression: **None**
 
