@@ -10,6 +10,7 @@
      * Has a "Time Delay" attribute 
      * Time Delay Value chosen random between 2 variables (publics) 
 
+
 * Solid object to walk over (Platform)
 * Solid object that destroys player or clone in collision (Lava)
 * Respawn player in random Active clone collision when destroyed
