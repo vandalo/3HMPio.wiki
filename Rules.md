@@ -1,9 +1,9 @@
 **Main Camera**
 * Camera > Projection > **Orthographic**
-* Camera > Projection > **Size: 5,4**
+* Camera > Projection > **Size: 4,21875**
 
-**Each section of modular structure must be at least 50x50px or multiple (100, 150, 200, 250...)**
-**Chicken must be 45x70px**
+**Each section of modular structure must be at least 64x64px or multiple (128, 192, 256...)**
+**Chicken must be 48px width**
 
 **Each Imported Image**
 * Image > Import Setting > Texture Type: **Sprite(2D and UI)**
