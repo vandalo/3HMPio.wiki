@@ -9,7 +9,7 @@
 * Image > Import Setting > Filter Mode: **Point(no filter)**
 * Image > Import Setting > Compression: **None**
 
-**Each modular sprite or anything that has to follow the GRID (almost everything that will not move)**
+**Each modular sprite or anything that has to follow the GRID (everything that will not move)**
 * Image > Import Setting > Pivot: **Bottom Left**
 
 **Each Sprite that will move, have physics or will not follow the **GRID** (Chickens, falling obj...)** 
